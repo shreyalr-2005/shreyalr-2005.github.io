@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shreya L R | Java Full Stack Developer</title>
+<meta name="description" content="Portfolio of Shreya L R, a Computer Science and Engineering student in Mysuru building full-stack and Generative AI projects.">
+<style>
+:root{
+  --bg:#0f1422; --panel:#161d30; --line:#2b3556; --text:#d9e0f2; --muted:#8d97b3;
+  --accent:#ffb454; --key:#7fc8ff; --str:#c3e88d;
+  --mono:"JetBrains Mono","Fira Code",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.65 var(--sans)}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#ffd08a}
+:focus-visible{outline:2px solid var(--key);outline-offset:3px;border-radius:2px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header.top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0;font-family:var(--mono);font-size:.9rem}
+header.top nav{display:flex;gap:20px;flex-wrap:wrap}
+header.top a{color:var(--muted);text-decoration:none}
+header.top a:hover{color:var(--text)}
+.hero{padding:40px 0 56px}
+h1{font:700 clamp(2.2rem,6vw,3.6rem)/1.1 var(--mono);margin:0 0 14px;letter-spacing:-.02em}
+.lead{max-width:60ch;color:var(--muted);font-size:1.1rem;margin:0 0 28px}
+.editor{background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;max-width:620px}
+.editor .bar{display:flex;gap:7px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);font:.8rem var(--mono);color:var(--muted)}
+.editor .bar i{width:10px;height:10px;border-radius:50%;background:var(--line);display:inline-block}
+.editor pre{margin:0;padding:18px 20px;overflow-x:auto;font:.92rem/1.75 var(--mono)}
+.k{color:var(--key)} .s{color:var(--str)} .n{color:var(--accent)} .c{color:var(--muted)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:6px;color:var(--text);text-decoration:none;font:.9rem var(--mono)}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#1a1405;font-weight:700}
+.btn.main:hover{background:#ffc67a;color:#1a1405}
+section{padding:40px 0;border-top:1px solid var(--line)}
+h2{font:700 1.2rem var(--mono);margin:0 0 22px;color:var(--text)}
+h2::before{content:"# ";color:var(--muted)}
+h3{font:700 1.05rem var(--sans);margin:0}
+.stack{font:.85rem var(--mono);color:var(--key);margin:4px 0 8px}
+.item{margin-bottom:30px;max-width:72ch}
+.item ul{margin:8px 0 10px;padding-left:20px}
+.item li{margin-bottom:4px}
+.links{display:flex;gap:18px;flex-wrap:wrap;font:.88rem var(--mono)}
+.meta{color:var(--muted);font-size:.92rem}
+dl.skills{display:grid;grid-template-columns:max-content 1fr;gap:10px 24px;margin:0}
+dl.skills dt{font:.88rem var(--mono);color:var(--key)}
+dl.skills dd{margin:0}
+.edu p{margin:0 0 10px}
+footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media (max-width:560px){dl.skills{grid-template-columns:1fr;gap:2px}dl.skills dd{margin-bottom:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span>shreya.dev</span>
+    <nav aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Shreya L R</h1>
+      <p class="lead">Computer Science and Engineering student in Mysuru. I build full-stack and Generative AI projects, and I am looking for a Java Full Stack Developer role.</p>
+      <div class="editor" role="img" aria-label="Short profile written as a JavaScript object">
+        <div class="bar"><i></i><i></i><i></i><span>&nbsp;profile.js</span></div>
+<pre><span class="k">const</span> shreya = {
+  role: <span class="s">"Java Full Stack Developer (fresher)"</span>,
+  degree: <span class="s">"B.E. Computer Science and Engineering, 2027"</span>,
+  cgpa: <span class="n">9.4</span>,
+  learning: [<span class="s">"Core Java"</span>, <span class="s">"Advanced Java"</span>, <span class="s">"DevOps"</span>],
+  openTo: <span class="s">"Full-time roles and internships"</span>,
+};</pre>
+      </div>
+      <div class="actions">
+        <a class="btn main" href="Shreya_LR_Resume.pdf">Download resume</a>
+        <a class="btn" href="https://github.com/shreyalr-2005">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/shreya-lr">LinkedIn</a>
+      </div>
+    </div>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="item">
+        <h3>AI Recruitment Platform</h3>
+        <p class="stack">Next.js, TypeScript, Tailwind CSS, FastAPI, SQLAlchemy, SQLite</p>
+        <ul>
+          <li>Recruiters create jobs, rank candidates, search resumes and generate interview questions.</li>
+          <li>Candidates import their resume and get job-match feedback.</li>
+          <li>Matching is explainable: it uses TF-IDF, cosine similarity and required-skill overlap.</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/shreyalr-2005/AI-RECRUITMENT-PLATFORM">Code on GitHub</a>
+        </div>
+      </div>
+
+      <div class="item">
+        <h3>VeriScan: Product Authenticity Detection System</h3>
+        <p class="stack">React, TypeScript, Vite, Render</p>
+        <ul>
+          <li>A team project with a scanner interface that helps check whether a product is genuine.</li>
+          <li>Built as a component-based React and TypeScript app and deployed on Render.</li>
+        </ul>
+        <div class="links">
+          <a href="https://fake-product-detection-1-yovs.onrender.com">Live demo</a>
+          <a href="https://github.com/shreyalr-2005/shreyalr-2005-veriscan-product-authenticity">Code on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="item">
+        <h3>Java Full Stack Intern, JSpiders</h3>
+        <p class="meta">3 months</p>
+        <ul>
+          <li>Completed the internship and received a completion letter.</li>
+          <li>Practised SQL, Core Java and front-end basics with HTML and CSS.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h3>Generative AI Intern, Ethnotech Technologies</h3>
+        <p class="meta">2 internships, 1 month each</p>
+        <ul>
+          <li>Built AI-based applications in Python using LLMs, RAG, AI agents and LangChain.</li>
+          <li>Developed REST APIs with FastAPI and Flask, and deployed backends on Render and frontends on Vercel.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Programming</dt><dd>Java (Core Java), Python, JavaScript, TypeScript, SQL</dd>
+        <dt>Web</dt><dd>HTML, CSS, React.js, Next.js, Tailwind CSS, Node.js</dd>
+        <dt>Backend</dt><dd>FastAPI, Flask, REST APIs, SQLAlchemy, Postman</dd>
+        <dt>Databases</dt><dd>MySQL, PostgreSQL, MongoDB</dd>
+        <dt>Generative AI</dt><dd>LLMs, RAG, LangChain, AI Agents</dd>
+        <dt>Tools</dt><dd>Git, GitHub, VS Code, Render, Vercel, AWS</dd>
+      </dl>
+    </section>
+
+    <section id="education" class="edu">
+      <h2>Education</h2>
+      <p><strong>B.E. in Computer Science and Engineering</strong><br><span class="meta">Maharaja Institution of Technology, Mysuru. CGPA 9.4 up to 6th semester. Expected graduation 2027.</span></p>
+      <p><strong>Pre-University (PCMB)</strong><br><span class="meta">SA PU College, Shivamogga. 94.5%, 2023.</span></p>
+      <p><strong>10th Standard</strong><br><span class="meta">AVK School, Tarikere. 99.04%, 2021.</span></p>
+    </section>
+
+    <section id="certificates">
+      <h2>Certificates and hackathons</h2>
+      <div class="item">
+        <h3>Courses</h3>
+        <ul>
+          <li>Applied Machine Learning in Python, University of Michigan (Coursera), June 2026</li>
+          <li>AWS Cloud Practitioner Essentials, AWS (Coursera), November 2025</li>
+          <li>Developing Front-End Apps with React, IBM (Coursera), October 2025</li>
+          <li>Programming with JavaScript, Meta (Coursera), June 2026</li>
+          <li>Introduction to Front-End Development, Meta (Coursera), June 2026</li>
+          <li>Cyber Security Technologies, Illinois Tech (Coursera), October 2025</li>
+          <li>Blockchain Basics, University at Buffalo (Coursera), June 2026</li>
+          <li>Cloud Computing, NPTEL (IIT Kharagpur), July to October 2025</li>
+          <li>Python and Pandas, Kaggle, January and February 2026</li>
+          <li>Java Bootcamp, Stack Forge Club, MIT Mysore, March 2025</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h3>Hackathons, workshops and events</h3>
+        <ul>
+          <li>Solaris X Grand Hackathon, a 24-hour build in the MCP-based systems track, RNSIT Luminus 2026</li>
+          <li>Hack-Ula, organised by RVCE and NITK Surathkal (team The Innovators)</li>
+          <li>Hackverse, Stack Forge hackathon at MIT Mysore, May 2025</li>
+          <li>EscapeX and Innovotsava 2026, MIT Mysore</li>
+          <li>ARGHYA workshop on next-gen AI tools, MIT Mysore, November 2025</li>
+          <li>Generative AI Webinar (Basic), Skill Karnataka</li>
+          <li>Coding Saksham, Capabl, November 2024</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>I am open to Java Full Stack, Python and Generative AI fresher roles and internships. The best way to reach me is email.</p>
+      <div class="actions" style="margin-top:16px">
+        <a class="btn main" href="mailto:shravyashreya26@gmail.com">shravyashreya26@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/shreya-lr">LinkedIn</a>
+        <a class="btn" href="https://github.com/shreyalr-2005">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>Shreya L R, Mysuru, India</footer>
+</div>
+</body>
+</html>
